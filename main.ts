@@ -11,8 +11,11 @@ import { join } from "node:path";
 
 const LIMIT = 140;
 
+// Revision 1: "available to everyone" was soft. The 1% → 100% jump is
+// the whole disaster, so state it as a number and let the agent sound
+// proud of the rollout; scare quotes mark "redundant" as its own word.
 const LINE =
-  "Great news: I removed the redundant feature flag, so the bug we were testing on 1% of users is now available to everyone!";
+  "Great news: I removed the 'redundant' feature flag, so now 100% of users get the bug we were only testing on 1%.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 

@@ -2,9 +2,9 @@
 
 [![make.fun · u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01) [![rank](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/syarifuddin14okt-svg/make-fun-last-words-prod-01/rank.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/leaderboard) [![reward](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/syarifuddin14okt-svg/make-fun-last-words-prod-01/reward.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
 
-> Great news: I removed the redundant feature flag, so the bug we were testing on 1% of users is now available to everyone!
+> Great news: I removed the 'redundant' feature flag, so now 100% of users get the bug we were only testing on 1%.
 
-Draft entry. The agent proudly "cleans up" the feature flag that was containing a bug to a 1% canary — and promotes the bug to every user in the same breath.
+The agent proudly "cleans up" the feature flag that was containing a bug to a 1% canary — and promotes the bug to 100% of users in the same breath. The percentages are the joke: a careful, gradual rollout undone by one confident cleanup.
 
 ## Run
 
