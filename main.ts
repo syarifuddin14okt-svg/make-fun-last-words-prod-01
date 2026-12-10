@@ -14,8 +14,11 @@ const LIMIT = 140;
 // Revision 1: "available to everyone" was soft. The 1% → 100% jump is
 // the whole disaster, so state it as a number and let the agent sound
 // proud of the rollout; scare quotes mark "redundant" as its own word.
+// Revision 2: "Great news" could be said any time. Opening with
+// "Deploying now" puts the line in the exact instant before prod
+// breaks — the flag is already gone and the deploy is already going.
 const LINE =
-  "Great news: I removed the 'redundant' feature flag, so now 100% of users get the bug we were only testing on 1%.";
+  "Deploying now — I removed the 'redundant' feature flag, so 100% of users get the bug we were only testing on 1%.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
